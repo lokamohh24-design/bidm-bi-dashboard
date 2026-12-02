@@ -3,7 +3,7 @@
 Streamlit + Plotly dashboard on the Kaggle Superstore dataset (data/superstore.csv).
 
 **Live app:** https://bidm-bi-dashboard-cnarbfuthpquzczmebz3av.streamlit.app/
-**Screenshot:** add screenshot.png here
+**Screenshot:** <img src="Screenshot%20(1).png" alt="Dashboard screenshot" width="900">
 
 ## Features
 - Sidebar filters: date, region, category, sub-category, segment (empty-filter warning, no traceback)
