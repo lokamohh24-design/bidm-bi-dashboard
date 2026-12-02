@@ -2,7 +2,7 @@
 
 Streamlit + Plotly dashboard on the Kaggle Superstore dataset (data/superstore.csv).
 
-**Live app:** PASTE-YOUR-STREAMLIT-LINK-HERE
+**Live app:** https://bidm-bi-dashboard-cnarbfuthpquzczmebz3av.streamlit.app/
 **Screenshot:** add screenshot.png here
 
 ## Features
